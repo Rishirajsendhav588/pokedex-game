@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Pokémon silhouette">
+  <g fill="#0a0a0a">
+    <!-- Left and right ears -->
+    <path d="M72 60 Q64 34 67 20 Q77 32 83 54 Z" />
+    <path d="M88 55 Q103 35 118 27 Q109 46 97 62 Z" />
+
+    <!-- Head and cheek -->
+    <ellipse cx="82" cy="76" rx="24" ry="21" />
+    <circle cx="63" cy="78" r="8" />
+
+    <!-- Torso -->
+    <path d="M62 92 Q58 124 68 144 Q84 152 100 144 Q112 122 102 90 Z" />
+
+    <!-- Arms -->
+    <path d="M64 98 L44 104 Q40 107 45 111 L65 110 Z" />
+    <path d="M98 102 L112 110 Q114 114 109 116 L96 112 Z" />
+
+    <!-- Feet -->
+    <path d="M70 142 L64 156 Q68 160 75 157 L80 146 Z" />
+    <path d="M94 143 L98 157 Q105 159 109 154 L103 142 Z" />
+
+    <!-- Lightning-bolt tail -->
+    <path d="M103 130 L118 120 L113 110 L132 96 L125 86 L152 46 L164 62 L142 92 L148 102 L126 116 L130 125 L104 136 Z" />
+  </g>
+</svg>
