@@ -4,7 +4,7 @@ import { fetchPokemon } from "../context/PokeServies";
 
 export default function PokemonDisplay() {
 
-  const { pokemon, dispatch, score, life } = useContext(PokeContext)
+  const { pokemon, dispatch, score, life, restartCount } = useContext(PokeContext)
 
   const getPokemon = async (id) => {
     const data = await fetchPokemon(id)
@@ -15,8 +15,9 @@ export default function PokemonDisplay() {
   }
 
   useEffect(() => {
+    if (score === 100 || life === 0) return
     getPokemon(Math.floor(Math.random() * 200 + 1))
-  }, [score, life])
+  }, [score, life, restartCount])
 
 
   if (!pokemon) {

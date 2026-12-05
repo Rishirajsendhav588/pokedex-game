@@ -17,6 +17,15 @@ const PokeReducer = (state, action) => {
                 ...state,
                 life: state.life - 1
             }
+        case "RESTART_GAME":
+            return {
+                ...state,
+                pokemon: null,
+                life: 3,
+                score: 0,
+                questions: 0,
+                restartCount: state.restartCount + 1
+            }
 
 
         default:
